@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\huevcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|solutionrelative:huevcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|c:\\tareas universidad\\7mo semestre\\arquitectura de computadoras\\proyecto final\\pesadora_clasificadora_huevos\\huevcontrol\\huevcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|solutionrelative:huevcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\HuevControl\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HuevControl\\MainWindow.xaml",
+              "ToolTip": "C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\HuevControl\\MainWindow.xaml",
+              "RelativeToolTip": "HuevControl\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-22T00:42:06.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\HuevControl\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HuevControl\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Tareas Universidad\\7mo Semestre\\Arquitectura de computadoras\\Proyecto final\\Pesadora_Clasificadora_Huevos\\HuevControl\\HuevControl\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HuevControl\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAlwIkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T00:42:05.028Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
