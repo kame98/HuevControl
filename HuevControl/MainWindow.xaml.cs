@@ -1,10 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Linq;
+using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Media;
+using System.Windows.Threading;
 using HuevControl.Models;
 using HuevControl.Services;
+using HuevControl.Views;
 
 namespace HuevControl
 {
@@ -16,8 +20,11 @@ namespace HuevControl
         private readonly SerialCommunication serialCommunication = new SerialCommunication();
         private readonly SocketServer socketServer = new SocketServer();
         private readonly SocketClient socketClient = new SocketClient();
+        private readonly HuevosApiClient apiClient = new HuevosApiClient();
         private readonly Queue<string> logEntries = new Queue<string>();
+        private readonly DispatcherTimer reportTimer;
         private int processedEggs;
+        private bool isReportLoading;
 
         public MainWindow()
         {
@@ -25,13 +32,21 @@ namespace HuevControl
             WireEvents();
             LoadSerialPorts();
             AddLog("Aplicacion iniciada.");
+
+            reportTimer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(5) };
+            reportTimer.Tick += async (s, e) => await RefreshReportAsync();
+            reportTimer.Start();
+
+            Loaded += async (s, e) => await RefreshReportAsync();
         }
 
         protected override void OnClosed(EventArgs e)
         {
+            reportTimer?.Stop();
             serialCommunication.Dispose();
             socketClient.Dispose();
             socketServer.Dispose();
+            apiClient.Dispose();
             base.OnClosed(e);
         }
 
@@ -175,6 +190,102 @@ namespace HuevControl
                 AddLog("Dato recibido por cliente: " + measurement.ToWireMessage());
                 UpdateConnectionStatus();
             });
+
+            _ = RegisterMeasurementAsync(measurement);
+        }
+
+        private async Task RegisterMeasurementAsync(EggMeasurement measurement)
+        {
+            HuevoCreateDto dto;
+            try
+            {
+                dto = HuevosApiClient.FromMeasurement(measurement);
+            }
+            catch (InvalidOperationException ex)
+            {
+                Dispatcher.Invoke(() => AddLog("Medicion descartada: " + ex.Message));
+                return;
+            }
+
+            try
+            {
+                HuevoDto creado = await apiClient.CreateAsync(dto);
+                Dispatcher.Invoke(() => AddLog(
+                    "Registrado en API: Id=" + creado.Id +
+                    " Peso=" + dto.Peso.Value.ToString("0.00", CultureInfo.InvariantCulture) + "g" +
+                    " " + creado.Categoria + "/" + creado.Color));
+                await RefreshReportAsync();
+            }
+            catch (Exception ex)
+            {
+                Dispatcher.Invoke(() => AddLog("Fallo registro en API: " + ex.Message));
+            }
+        }
+
+        private async void RefreshReportButton_Click(object sender, RoutedEventArgs e)
+        {
+            await RefreshReportAsync();
+        }
+
+        private void HuevosRegistradosButton_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                var ventana = new HuevosRegistradosWindow(apiClient)
+                {
+                    Owner = this
+                };
+                ventana.Show();
+            }
+            catch (Exception ex)
+            {
+                AddLog("No se pudo abrir Huevos Registrados: " + ex.Message);
+            }
+        }
+
+        private async Task RefreshReportAsync()
+        {
+            if (isReportLoading) return;
+            isReportLoading = true;
+            try
+            {
+                HuevoStatsDto stats = await apiClient.GetStatsAsync();
+                Dispatcher.Invoke(() =>
+                {
+                    var categorias = Ordenar(stats.PorCategoria);
+                    var colores = Ordenar(stats.PorColor);
+
+                    ReportTotalText.Text = stats.Total.ToString(CultureInfo.InvariantCulture);
+                    ReportPesoPromText.Text = stats.Total == 0
+                        ? "--"
+                        : stats.PesoPromedio.ToString("0.0", CultureInfo.InvariantCulture);
+
+                    ReportCategoriaItems.ItemsSource = categorias;
+                    ReportColorItems.ItemsSource = colores;
+
+                    ReportCategoriaEmpty.Visibility = categorias.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
+                    ReportColorEmpty.Visibility = colores.Count == 0 ? Visibility.Visible : Visibility.Collapsed;
+
+                    ReportStatusText.Text = "Actualizado " + DateTime.Now.ToString("HH:mm:ss", CultureInfo.InvariantCulture);
+                });
+            }
+            catch (Exception ex)
+            {
+                Dispatcher.Invoke(() =>
+                {
+                    ReportStatusText.Text = "Error: " + ex.Message;
+                });
+            }
+            finally
+            {
+                isReportLoading = false;
+            }
+        }
+
+        private static List<KeyValuePair<string, int>> Ordenar(Dictionary<string, int> data)
+        {
+            if (data == null) return new List<KeyValuePair<string, int>>();
+            return data.OrderByDescending(p => p.Value).ThenBy(p => p.Key).ToList();
         }
 
         private void Component_StatusChanged(object sender, string status)

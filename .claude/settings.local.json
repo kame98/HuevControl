@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($path = \"c:\\\\Users\\\\eduli\\\\Documents\\\\U\\\\Arqui1\\\\HuevControl\\\\HuevControl\\\\Services\\\\HuevosApiClient.cs\"; $content = [System.IO.File]::ReadAllText\\($path, [System.Text.UTF8Encoding]::new\\($false\\)\\); [System.IO.File]::WriteAllText\\($path, $content, [System.Text.UTF8Encoding]::new\\($true\\)\\); $bytes = [System.IO.File]::ReadAllBytes\\($path\\)[0..2]; \\($bytes | ForEach-Object { $_.ToString\\('X2'\\) }\\) -join ' ')"
+    ]
+  }
+}

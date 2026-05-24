@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "AMyNcD1vt6A=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\HuevControl.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\eduli\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

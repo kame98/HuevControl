@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|c:\\users\\eduli\\documents\\u\\arqui1\\huevcontrol\\huevcontrol\\views\\huevosregistradoswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|solutionrelative:huevcontrol\\views\\huevosregistradoswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|c:\\users\\eduli\\documents\\u\\arqui1\\huevcontrol\\huevcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|solutionrelative:huevcontrol\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|c:\\users\\eduli\\documents\\u\\arqui1\\huevcontrol\\huevcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B95973E5-6D42-4391-B815-D1FE9B847CB7}|HuevControl\\HuevControl.csproj|solutionrelative:huevcontrol\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HuevosRegistradosWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\Views\\HuevosRegistradosWindow.xaml",
+              "RelativeDocumentMoniker": "HuevControl\\Views\\HuevosRegistradosWindow.xaml",
+              "ToolTip": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\Views\\HuevosRegistradosWindow.xaml",
+              "RelativeToolTip": "HuevControl\\Views\\HuevosRegistradosWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-24T05:18:05.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "HuevControl\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\MainWindow.xaml",
+              "RelativeToolTip": "HuevControl\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-24T05:17:41.883Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "HuevControl\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\eduli\\Documents\\U\\Arqui1\\HuevControl\\HuevControl\\MainWindow.xaml.cs",
+              "RelativeToolTip": "HuevControl\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAewPEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T04:30:13.431Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

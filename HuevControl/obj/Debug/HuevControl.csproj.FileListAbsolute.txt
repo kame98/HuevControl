@@ -13,3 +13,21 @@ C:\Tareas Universidad\7mo Semestre\Arquitectura de computadoras\Proyecto final\P
 C:\Tareas Universidad\7mo Semestre\Arquitectura de computadoras\Proyecto final\Pesadora_Clasificadora_Huevos\HuevControl\HuevControl\obj\Debug\HuevControl.exe
 C:\Tareas Universidad\7mo Semestre\Arquitectura de computadoras\Proyecto final\Pesadora_Clasificadora_Huevos\HuevControl\HuevControl\obj\Debug\HuevControl.pdb
 C:\Tareas Universidad\7mo Semestre\Arquitectura de computadoras\Proyecto final\Pesadora_Clasificadora_Huevos\HuevControl\HuevControl\obj\Debug\HuevControl.exe.config
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\bin\Debug\HuevControl.exe.config
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\bin\Debug\HuevControl.exe
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\bin\Debug\HuevControl.pdb
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\bin\Debug\Newtonsoft.Json.dll
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.csproj.AssemblyReference.cache
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\MainWindow.baml
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\MainWindow.g.cs
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\App.g.cs
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl_MarkupCompile.cache
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.g.resources
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.Properties.Resources.resources
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.csproj.GenerateResource.cache
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.csproj.CoreCompileInputs.cache
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevCont.2A0B28CC.Up2Date
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.exe
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\HuevControl.pdb
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\Views\HuevosRegistradosWindow.baml
+C:\Users\eduli\Documents\U\Arqui1\HuevControl\HuevControl\obj\Debug\Views\HuevosRegistradosWindow.g.cs

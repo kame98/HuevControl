@@ -137,7 +137,9 @@
 
             <Grid Grid.Column="0">
                 <Grid.RowDefinitions>
-                    <RowDefinition Height="*" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="18" />
+                    <RowDefinition Height="Auto" />
                     <RowDefinition Height="18" />
                     <RowDefinition Height="*" />
                 </Grid.RowDefinitions>
@@ -247,6 +249,299 @@
                                    Margin="0,8,0,0" />
                     </StackPanel>
                 </Border>
+
+                <Border Grid.Row="4"
+                        Grid.Column="0"
+                        Grid.ColumnSpan="3"
+                        Style="{StaticResource PanelBorderStyle}"
+                        BorderBrush="#A7F3D0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                            <RowDefinition Height="Auto" />
+                        </Grid.RowDefinitions>
+
+                        <Grid Grid.Row="0" Margin="0,0,0,16">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel>
+                                <TextBlock Text="Reporte"
+                                           FontSize="20"
+                                           FontWeight="Bold"
+                                           Foreground="#0F172A" />
+                            </StackPanel>
+                            <Button Grid.Column="1"
+                                    Content="Refrescar"
+                                    Style="{StaticResource SecondaryButtonStyle}"
+                                    Click="RefreshReportButton_Click"
+                                    Margin="0" />
+                        </Grid>
+
+                        <Grid Grid.Row="1" Margin="0,0,0,18">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="14" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0"
+                                    Background="#ECFDF5"
+                                    BorderBrush="#A7F3D0"
+                                    BorderThickness="1"
+                                    CornerRadius="10"
+                                    Padding="18,14">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="Total de huevos"
+                                                   FontSize="13"
+                                                   FontWeight="SemiBold"
+                                                   Foreground="#047857" />
+                                        <TextBlock x:Name="ReportTotalText"
+                                                   Text="--"
+                                                   FontSize="42"
+                                                   FontWeight="Bold"
+                                                   Foreground="#064E3B" />
+                                    </StackPanel>
+                                    <Border Grid.Column="1"
+                                            Width="52"
+                                            Height="52"
+                                            CornerRadius="26"
+                                            Background="#A7F3D0"
+                                            VerticalAlignment="Center">
+                                        <TextBlock Text="#"
+                                                   FontSize="22"
+                                                   FontWeight="Bold"
+                                                   Foreground="#065F46"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center" />
+                                    </Border>
+                                </Grid>
+                            </Border>
+
+                            <Border Grid.Column="2"
+                                    Background="#EFF6FF"
+                                    BorderBrush="#BFDBFE"
+                                    BorderThickness="1"
+                                    CornerRadius="10"
+                                    Padding="18,14">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel>
+                                        <TextBlock Text="Peso promedio"
+                                                   FontSize="13"
+                                                   FontWeight="SemiBold"
+                                                   Foreground="#1D4ED8" />
+                                        <StackPanel Orientation="Horizontal">
+                                            <TextBlock x:Name="ReportPesoPromText"
+                                                       Text="--"
+                                                       FontSize="42"
+                                                       FontWeight="Bold"
+                                                       Foreground="#1E3A8A" />
+                                            <TextBlock Text=" g"
+                                                       FontSize="20"
+                                                       FontWeight="SemiBold"
+                                                       Foreground="#64748B"
+                                                       Margin="6,16,0,0" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                    <Border Grid.Column="1"
+                                            Width="52"
+                                            Height="52"
+                                            CornerRadius="26"
+                                            Background="#BFDBFE"
+                                            VerticalAlignment="Center">
+                                        <TextBlock Text="g"
+                                                   FontSize="22"
+                                                   FontWeight="Bold"
+                                                   Foreground="#1E3A8A"
+                                                   HorizontalAlignment="Center"
+                                                   VerticalAlignment="Center" />
+                                    </Border>
+                                </Grid>
+                            </Border>
+                        </Grid>
+
+                        <Grid Grid.Row="2">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="18" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            <Border Grid.Column="0"
+                                    Background="#FFFBEB"
+                                    BorderBrush="#FDE68A"
+                                    BorderThickness="1"
+                                    CornerRadius="10"
+                                    Padding="16,14">
+                                <StackPanel>
+                                    <Grid Margin="0,0,0,12">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Width="34"
+                                                Height="34"
+                                                CornerRadius="6"
+                                                Background="#FCD34D"
+                                                Margin="0,0,10,0">
+                                            <TextBlock Text="C"
+                                                       Foreground="#78350F"
+                                                       FontSize="18"
+                                                       FontWeight="Bold"
+                                                       HorizontalAlignment="Center"
+                                                       VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                            <TextBlock Text="Por categoria"
+                                                       FontSize="14"
+                                                       FontWeight="SemiBold"
+                                                       Foreground="#78350F" />
+                                            <TextBlock Text="Distribucion segun categoria del Arduino"
+                                                       FontSize="11"
+                                                       Foreground="#92400E" />
+                                        </StackPanel>
+                                    </Grid>
+                                    <ItemsControl x:Name="ReportCategoriaItems">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <Border Background="White"
+                                                        CornerRadius="8"
+                                                        Padding="12,8"
+                                                        Margin="0,3"
+                                                        BorderBrush="#FDE68A"
+                                                        BorderThickness="1">
+                                                    <Grid>
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="*" />
+                                                            <ColumnDefinition Width="Auto" />
+                                                        </Grid.ColumnDefinitions>
+                                                        <TextBlock Text="{Binding Key}"
+                                                                   Foreground="#0F172A"
+                                                                   FontSize="14"
+                                                                   FontWeight="SemiBold"
+                                                                   VerticalAlignment="Center" />
+                                                        <Border Grid.Column="1"
+                                                                Background="#FEF3C7"
+                                                                CornerRadius="12"
+                                                                Padding="10,2">
+                                                            <TextBlock Text="{Binding Value}"
+                                                                       Foreground="#92400E"
+                                                                       FontWeight="Bold"
+                                                                       FontSize="14" />
+                                                        </Border>
+                                                    </Grid>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                    <TextBlock x:Name="ReportCategoriaEmpty"
+                                               Text="Sin datos aun"
+                                               FontSize="12"
+                                               Foreground="#92400E"
+                                               FontStyle="Italic"
+                                               Margin="0,6,0,0"
+                                               Visibility="Collapsed" />
+                                </StackPanel>
+                            </Border>
+
+                            <Border Grid.Column="2"
+                                    Background="#FAF5FF"
+                                    BorderBrush="#DDD6FE"
+                                    BorderThickness="1"
+                                    CornerRadius="10"
+                                    Padding="16,14">
+                                <StackPanel>
+                                    <Grid Margin="0,0,0,12">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <Border Width="34"
+                                                Height="34"
+                                                CornerRadius="6"
+                                                Background="#C4B5FD"
+                                                Margin="0,0,10,0">
+                                            <TextBlock Text="O"
+                                                       Foreground="#4C1D95"
+                                                       FontSize="18"
+                                                       FontWeight="Bold"
+                                                       HorizontalAlignment="Center"
+                                                       VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                            <TextBlock Text="Por color"
+                                                       FontSize="14"
+                                                       FontWeight="SemiBold"
+                                                       Foreground="#4C1D95" />
+                                            <TextBlock Text="Distribucion segun color reportado"
+                                                       FontSize="11"
+                                                       Foreground="#6D28D9" />
+                                        </StackPanel>
+                                    </Grid>
+                                    <ItemsControl x:Name="ReportColorItems">
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <Border Background="White"
+                                                        CornerRadius="8"
+                                                        Padding="12,8"
+                                                        Margin="0,3"
+                                                        BorderBrush="#DDD6FE"
+                                                        BorderThickness="1">
+                                                    <Grid>
+                                                        <Grid.ColumnDefinitions>
+                                                            <ColumnDefinition Width="*" />
+                                                            <ColumnDefinition Width="Auto" />
+                                                        </Grid.ColumnDefinitions>
+                                                        <TextBlock Text="{Binding Key}"
+                                                                   Foreground="#0F172A"
+                                                                   FontSize="14"
+                                                                   FontWeight="SemiBold"
+                                                                   VerticalAlignment="Center" />
+                                                        <Border Grid.Column="1"
+                                                                Background="#EDE9FE"
+                                                                CornerRadius="12"
+                                                                Padding="10,2">
+                                                            <TextBlock Text="{Binding Value}"
+                                                                       Foreground="#5B21B6"
+                                                                       FontWeight="Bold"
+                                                                       FontSize="14" />
+                                                        </Border>
+                                                    </Grid>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                    <TextBlock x:Name="ReportColorEmpty"
+                                               Text="Sin datos aun"
+                                               FontSize="12"
+                                               Foreground="#6D28D9"
+                                               FontStyle="Italic"
+                                               Margin="0,6,0,0"
+                                               Visibility="Collapsed" />
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+
+                        <TextBlock Grid.Row="3"
+                                   x:Name="ReportStatusText"
+                                   Text=""
+                                   FontSize="11"
+                                   Foreground="#64748B"
+                                   Margin="0,12,0,0" />
+                    </Grid>
+                </Border>
             </Grid>
 
             <Border Grid.Column="2" Style="{StaticResource PanelBorderStyle}">
@@ -323,6 +618,11 @@
                                     Style="{StaticResource SecondaryButtonStyle}"
                                     Margin="0,0,8,8"
                                     Click="TestMessageButton_Click" />
+                            <Button x:Name="HuevosRegistradosButton"
+                                    Content="Huevos registrados"
+                                    Style="{StaticResource SecondaryButtonStyle}"
+                                    Margin="0,0,8,8"
+                                    Click="HuevosRegistradosButton_Click" />
                         </WrapPanel>
                     </StackPanel>
 

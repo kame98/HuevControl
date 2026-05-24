@@ -36,6 +36,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
+    <Reference Include="System.Configuration" />
     <Reference Include="System.Data" />
     <Reference Include="System.Xml" />
     <Reference Include="Microsoft.CSharp" />
@@ -51,6 +52,11 @@
     <Reference Include="PresentationFramework" />
   </ItemGroup>
   <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json">
+      <Version>13.0.3</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
     <ApplicationDefinition Include="App.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -64,11 +70,22 @@
       <SubType>Code</SubType>
     </Compile>
     <Compile Include="Models\EggMeasurement.cs" />
+    <Compile Include="Models\HuevoDto.cs" />
+    <Compile Include="Models\HuevoStatsDto.cs" />
     <Compile Include="MainWindow.xaml.cs">
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
+    <Page Include="Views\HuevosRegistradosWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="Views\HuevosRegistradosWindow.xaml.cs">
+      <DependentUpon>HuevosRegistradosWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
     <Compile Include="Services\EggMessageParser.cs" />
+    <Compile Include="Services\HuevosApiClient.cs" />
     <Compile Include="Services\SerialCommunication.cs" />
     <Compile Include="Services\SocketClient.cs" />
     <Compile Include="Services\SocketServer.cs" />
